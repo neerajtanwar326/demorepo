@@ -1,0 +1,8 @@
+{ 
+    "dash": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+    "firstname" : "Jane",
+    "lastname" :"Tester12",
+    "uname" :"Janet",
+    "edetials" :"viewPersonalDetails/empNumber",
+    "elist" :"https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList"
+ }
